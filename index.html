@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interior Design Portfolio Motafa ELHajj</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="logo">Mostafa</div>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#mywork">My Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <section class="hero" id="hero-section">
+        <div class="hero-bg"></div>
+        <h1 class="hero-title">Transforming Spaces, Elevating Lifestyles</h1>
+        <p class="hero-subtitle">Professional Interior Design for Inspired Living</p>
+        <a href="#portfolio" class="hero-btn">View My Work</a>
+      </section>
+    </header>
+    <main>
+      <section id="about" class="about-section">
+        <div class="container">
+          <h2>About Me</h2>
+          <p>I'm Mostafa, an interior designer passionate about creating beautiful, functional spaces tailored to your lifestyle and personality. With over 6 years of experience, I blend creativity with practical solutions for homes and businesses alike.</p>
+          <a class="hero-btn" href="cv mostafa.docx" target="_blank" rel="noopener">Download My CV</a>
+        </div>
+      </section>
+      <section id="portfolio" class="portfolio-section">
+        <div class="container">
+          <h2>Portfolio</h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Modern Living Room by Mostafa" />
+              <h3>Modern Living Room</h3>
+              <p>Elegant minimalism brought to life with earth tones and subtle accents.</p>
+            </div>
+            <div class="project-card">
+              <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=600&q=80" alt="Cozy Bedroom Oasis by Mostafa" />
+              <h3>Cozy Bedroom Oasis</h3>
+              <p>Soothing retreat featuring layered textures and calming palettes for restful sleep.</p>
+            </div>
+            <div class="project-card">
+              <img src="https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=600&q=80" alt="Creative Workspace by Mostafa" />
+              <h3>Creative Workspace</h3>
+              <p>Light-filled workspace combining function and beauty, perfect for inspiration.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="mywork" class="mywork-section">
+        <div class="container">
+          <h2>My Work</h2>
+          <div class="mywork-grid">
+            <div class="mywork-card" data-project="0">
+              <img src="mywork/project1/1.jpg" alt="Modern bar & living area" />
+              <h3><a href="#" class="mywork-card-link">Modern bar & living area</a></h3>
+            </div>
+            <div class="mywork-card" data-project="1">
+              <img src="mywork/project2/1.jpg" alt="The Urban Timber Kitchen" />
+              <h3><a href="#" class="mywork-card-link">The Urban Timber Kitchen</a></h3>
+            </div>
+            <div class="mywork-card" data-project="2">
+              <img src="mywork/project3/1.jpg" alt="kids' bedroom" />
+              <h3><a href="#" class="mywork-card-link">Kids’ bedroom</a></h3>
+            </div>
+            <div class="mywork-card" data-project="3">
+              <img src="mywork/project4/1.jpg" alt="Twilight Oasis Poolside" />
+              <h3><a href="#" class="mywork-card-link">Twilight Oasis Poolside</a></h3>
+            </div>
+            <div class="mywork-card" data-project="4">
+              <img src="mywork/project5/1.jpg" alt="Sleek Obsidian Vanityt" />
+              <h3><a href="#" class="mywork-card-link">Sleek Obsidian Vanityt</a></h3>
+            </div>
+            <div class="mywork-card" data-project="5">
+              <img src="mywork/project6/1.jpg" alt="Illuminated Billiards Lounge" />
+              <h3><a href="#" class="mywork-card-link">Illuminated Billiards Lounge</a></h3>
+            </div>
+            <div class="mywork-card" data-project="6">
+              <img src="mywork/project7/1.jpg" alt="Arched Luxury Cosmetics Boutique" />
+              <h3><a href="#" class="mywork-card-link">Arched Luxury Cosmetics Boutique</a></h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Modal for my work -->
+      <div class="mywork-modal" id="mywork-modal">
+        <span class="mywork-modal-close" id="mywork-modal-close">&times;</span>
+        <button class="mywork-modal-prev" id="mywork-modal-prev" aria-label="Previous image">&#10094;</button>
+        <img class="mywork-modal-img" id="mywork-modal-img" src="" alt="Project Work" />
+        <button class="mywork-modal-next" id="mywork-modal-next" aria-label="Next image">&#10095;</button>
+        <span id="mywork-modal-count" class="mywork-modal-count"></span>
+      </div>
+      <section id="services" class="services-section">
+        <div class="container">
+          <h2>Services</h2>
+          <ul class="services-list">
+            <li>Residential Interior Design</li>
+            <li>Commercial Spaces</li>
+            <li>Space Planning & Consulting</li>
+            <li>Color & Material Selection</li>
+            <li>Furniture & Décor Sourcing</li>
+          </ul>
+        </div>
+      </section>
+      <section id="testimonials" class="testimonials-section">
+        <div class="container">
+          <h2>Testimonials</h2>
+          <div class="testimonials-grid">
+            <blockquote>
+              <p>"A true professional with a creative vision. My home feels brand new!"</p>
+              <footer>- Jane Doe</footer>
+            </blockquote>
+            <blockquote>
+              <p>"From concept to completion, everything was seamless and stunning."</p>
+              <footer>- Mark Holder</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <h2>Contact</h2>
+          <div class="contact-details">
+            <p>Email: <a href="mailto:mhajjdesign@gmail.com">mhajjdesign@gmail.com</a></p>
+            <p>WhatsApp: <a href="https://wa.me/+96171885189" target="_blank">+961 71 885 189</a></p>
+           
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <span>&copy; 2025 Mostafa. All rights reserved.</span>
+          <ul class="footer-links">
+            <li>
+              <a href="https://wa.me/+96171885189" target="_blank" aria-label="WhatsApp">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;"><rect width="32" height="32" rx="16" fill="#25D366"/><path d="M23.978 20.638c-.344-.171-2.021-.962-2.334-1.071-.312-.108-.54-.163-.768.172-.23.335-.884 1.071-1.085 1.295-.201.223-.399.251-.743.079-1.174-.586-2.015-1.047-2.823-2.321-.213-.342.213-.468.611-1.554.075-.211.038-.393-.019-.555-.057-.163-.768-1.858-1.053-2.54-.277-.674-.552-.582-.768-.593-.199-.009-.426-.011-.653-.011-.227 0-.596.085-.908.406-.313.321-1.191 1.161-1.191 2.829 0 1.669 1.22 3.278 1.391 3.505s2.394 3.813 5.814 4.633c.814.191 1.447.153 1.992.091.608-.069 1.869-.763 2.134-1.501.263-.737.263-1.368.184-1.501-.078-.133-.311-.205-.655-.37ZM16.002 13.255a3.74 3.74 0 00-3.737 3.743c0 .659.172 1.292.504 1.843l-.66 2.033 2.135-.658a3.748 3.748 0 001.758.447 3.74 3.74 0 100-7.385Zm0-1.253a4.995 4.995 0 00-4.993 5c0 .989.263 1.94.763 2.782l-.81 2.495a.626.626 0 00.786.784l2.49-.769a4.998 4.998 0 002.668.755A4.995 4.995 0 0021 17c0-2.753-2.24-4.993-4.998-4.993Z" fill="#fff"/></svg>
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="scripts.js"></script>
+  </body>
+</html>
